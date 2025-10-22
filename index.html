@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robô Analista de Ações - Previsão Automática</title>
+    
+    <!-- Importa o Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Importa a fonte (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+
+    <!-- Configuração do Tailwind e estilos personalizados -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-sans bg-gray-900 text-white">
+
+    <!-- 1. Seção Hero -->
+    <header class="container mx-auto px-6 py-20 md:py-32 text-center">
+        <!-- Logo (Opcional) -->
+        <!-- <img src="[URL_DA_SUA_LOGO]" alt="Logo" class="h-12 mx-auto mb-6"> -->
+        <h1 class="text-4xl md:text-6xl font-black text-white leading-tight">
+            Pare de Adivinhar.
+            <span class="block text-green-400">Comece a Lucrar.</span>
+        </h1>
+        <p class="text-lg md:text-2xl text-gray-300 mt-6 max-w-3xl mx-auto">
+            O Robô Analista que prevê cotações de ações de forma automática. Opere com a confiança de um profissional, mesmo sendo iniciante.
+        </p>
+        <a href="#comprar" class="mt-10 px-10 py-4 text-lg font-bold text-gray-900 bg-green-400 rounded-lg hover:bg-green-300 transition duration-300 inline-block shadow-lg">
+            QUERO ACESSO IMEDIATO AGORA!
+        </a>
+        <p class="text-sm text-gray-400 mt-3">Vagas limitadas. Oferta especial de lançamento.</p>
+    </header>
+
+    <!-- 2. Seção de Provas Sociais -->
+    <section id="provas" class="bg-gray-800 py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl font-bold text-center text-white mb-12">
+                Veja o que Nossos Clientes Dizem
+            </h2>
+            <!-- Grid de Provas Sociais -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                
+                <!-- Prova Social 1 -->
+                <div class="bg-gray-700 p-6 rounded-lg shadow-lg">
+                    <p class="text-yellow-400 text-2xl mb-2">⭐⭐⭐⭐⭐</p>
+                    <p class="italic text-gray-300 mb-4">
+                        "Simplesmente incrível! Eu não entendia nada de análise. Com o robô, recebo os sinais e só executo. Meu saldo finalmente saiu do vermelho."
+                    </p>
+                    <p class="font-bold text-white">Ricardo M.</p>
+                    <p class="text-sm text-gray-400">São Paulo - SP</p>
+                </div>
+
+                <!-- Prova Social 2 -->
+                <div class="bg-gray-700 p-6 rounded-lg shadow-lg">
+                    <p class="text-yellow-400 text-2xl mb-2">⭐⭐⭐⭐⭐</p>
+                    <p class="italic text-gray-300 mb-4">
+                        "A precisão é assustadora. O robô me alertou sobre uma queda grande e eu saí a tempo. Já paguei o robô no primeiro mês."
+                    </p>
+                    <p class="font-bold text-white">Juliana F.</p>
+                    <p class="text-sm text-gray-400">Belo Horizonte - MG</p>
+                </div>
+
+                <!-- Prova Social 3 -->
+                <div class="bg-gray-700 p-6 rounded-lg shadow-lg">
+                    <p class="text-yellow-400 text-2xl mb-2">⭐⭐⭐⭐⭐</p>
+                    <p class="italic text-gray-300 mb-4">
+                        "Não tenho tempo de ficar olhando gráfico o dia todo. O robô faz a análise pesada e eu só tomo a decisão. Mudou meu jogo!"
+                    </p>
+                    <p class="font-bold text-white">Fernando T.</p>
+                    <p class="text-sm text-gray-400">Rio de Janeiro - RJ</p>
+                </div>
+
+                <!-- Prova Social 4 -->
+                <div class="bg-gray-700 p-6 rounded-lg shadow-lg">
+                    <p class="text-yellow-400 text-2xl mb-2">⭐⭐⭐⭐⭐</p>
+                    <p class="italic text-gray-300 mb-4">
+                        "Tinha medo de investir e perder meu dinheiro. Com os alertas do robô, ganhei confiança. O suporte também é nota 10, me ajudaram no início."
+                    </p>
+                    <p class="font-bold text-white">Mariana L.</p>
+                    <p class="text-sm text-gray-400">Curitiba - PR</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Seção de Oferta (Preço) - PREÇO ATUALIZADO PARA R$ 9,90 -->
+    <section id="comprar" class="bg-gray-900 py-20">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-2xl mx-auto bg-gray-800 p-8 md:p-12 rounded-lg shadow-2xl border border-green-400">
+                <p class="text-lg text-green-400 font-semibold">OFERTA DE LANÇAMENTO</p>
+                <!-- Preço "De" ajustado para a nova oferta -->
+                <p class="text-2xl text-gray-500 line-through my-2">De R$ 97,00</p>
+                <h3 class="text-5xl md:text-6xl font-black text-white my-4">
+                    <!-- Preço TOTAL ATUALIZADO -->
+                    R$ 9,90
+                </h3>
+                <!-- Texto de pagamento único ATUALIZADO -->
+                <p class="text-xl text-gray-300 mb-8">Pagamento único</p>
+                
+                <a href="[SEU_LINK_DE_CHECKOUT_DA_KWIFY]" class="block w-full px-10 py-5 text-xl font-bold text-gray-900 bg-green-400 rounded-lg hover:bg-green-300 transition duration-300 shadow-lg animate-pulse">
+                    COMPRE AGORA E GARANTA SUA VAGA!
+                </a>
+                
+                <p class="mt-6 text-gray-400">
+                    <span class="font-bold">Compra 100% segura.</span>
+                    <br>
+                    Você tem 7 dias de garantia incondicional.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Seção de FAQ (Perguntas Frequentes) -->
+    <section id="faq" class="bg-gray-800 py-20">
+        <div class="container mx-auto px-6 max-w-3xl">
+            <h2 class="text-3xl font-bold text-center text-white mb-12">
+                Perguntas Frequentes (FAQ)
+            </h2>
+            <div class="space-y-6">
+                
+                <!-- FAQ 1 -->
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <h3 class="font-bold text-lg text-white mb-2">P: Preciso ter experiência para usar o robô?</h3>
+                    <p class="text-gray-300">
+                        R: Não! O robô foi criado para todos. Ele faz a análise complexa e te entrega o sinal pronto ("COMPRAR" ou "VENDER") de forma simples e direta.
+                    </p>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <h3 class="font-bold text-lg text-white mb-2">P: O robô opera sozinho na minha conta?</h3>
+                    <p class="text-gray-300">
+                        R: Não. Por segurança, o robô envia a ANÁLISE e a RECOMENDAÇÃO. Você é quem decide se vai aplicar a operação na sua corretora. O controle final é 100% seu.
+                    </p>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <h3 class="font-bold text-lg text-white mb-2">P: É garantia de lucro?</h3>
+                    <p class="text-gray-300">
+                        R: Não existe garantia de lucro em renda variável. Nenhum produto sério pode prometer isso. No entanto, nosso robô usa tecnologia avançada para aumentar drasticamente suas chances de acerto, baseado em padrões de dados.
+                    </p>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="bg-gray-700 p-6 rounded-lg">
+                    <h3 class="font-bold text-lg text-white mb-2">P: Como recebo os sinais do robô?</h3>
+                    <p class="text-gray-300">
+                        R: Você receberá os alertas em tempo real através de um grupo exclusivo no WhatsApp ou Telegram, assim que o robô identificar uma oportunidade clara de entrada ou saída.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Footer -->
+    <footer class="bg-gray-900 py-10 text-center">
+        <div class="container mx-auto px-6 text-gray-500">
+            <p class="text-sm">© 2025 [Nome da Sua Empresa]. Todos os direitos reservados.</p>
+            <p class="text-xs mt-4 max-w-2xl mx-auto">
+                Aviso Legal: Este produto não garante resultados. Os resultados podem variar de pessoa para pessoa. O mercado de renda variável apresenta riscos e rentabilidade passada não é garantia de rentabilidade futura. Opere com responsabilidade.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+
